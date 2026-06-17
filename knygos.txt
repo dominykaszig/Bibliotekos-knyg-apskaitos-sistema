@@ -1,0 +1,15 @@
+4;Metai;Kristijonas Donelaitis;1818;6
+7;Paskenduole;Zemaite;1912;5
+6;Kuprelis;Ignas Seinius;1913;3
+5;Marti;Zemaite;1921;2
+9;Dede ir Dedes;Juozas Tumas-Vaizgantas;1929;2
+1;Altoriu Sesely;Vincas Mykolaitis-Putinas;1933;5
+8;Priesausrio Vieskeliai;Vincas Mykolaitis-Putinas;1936;4
+3;Dievu Miskas;Balys Sruoga;1957;4
+2;Balta Drobele;Antanas Skema;1958;3
+10;Silas Karalius;Juozas Baltusis;1970;3
+11;Vilniaus Pokeris;Ricardas Gavelis;1989;4
+15;Zuvis ir Drakonas;Vytautas Račickas;2001;4
+14;Seno Boksto Paslaptis;Vytautas Račickas;2005;5
+13;Tarp Pilku Debesu;Ruta Sepetys;2011;6
+12;Pietinia Kronikas;Rimantas Kmita;2017;7
