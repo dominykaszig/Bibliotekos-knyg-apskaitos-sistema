@@ -99,6 +99,16 @@ void pridetiKnyga(vector<Knyga>& knygos)
     cin >> nauja.id;
     cin.ignore();
 
+    // Tikriname ar ID jau egzistuoja
+    for (int i = 0; i < knygos.size(); i++)
+    {
+        if (knygos[i].id == nauja.id)
+        {
+            cout << "Klaida! Knyga su tokiu ID jau egzistuoja." << endl;
+            return;
+        }
+    }
+
     cout << "Iveskite pavadinima: ";
     getline(cin, nauja.pavadinimas);
 
@@ -114,6 +124,7 @@ void pridetiKnyga(vector<Knyga>& knygos)
     knygos.push_back(nauja);
 
     cout << "Knyga prideta." << endl;
+}
 }
 
 void redaguotiKnyga(vector<Knyga>& knygos)
